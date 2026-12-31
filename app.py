@@ -1,3 +1,7 @@
+st.set_page_config(
+    page_title="StudyMate",
+    page_icon="studymate.png"
+)
 import streamlit as st
 import sqlite3
 import hashlib
